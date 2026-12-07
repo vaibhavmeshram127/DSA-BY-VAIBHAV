@@ -1,29 +1,30 @@
 class Solution {
     public int findUnsortedSubarray(int[] nums) {
-
-        int max=nums[0];
-        int wrongp1=-1;
+       
+        int max=Integer.MIN_VALUE;
+        int p1=0;
         for(int i=0;i<nums.length;i++){
-            max=Math.max(max,nums[i]);
-            if(nums[i]<max){
-                wrongp1=i;
-            }
+            if(nums[i]>=max){
+                max=nums[i];
+            }else{
+                p1=i;
 
+            }
         }
-        int wrongp2=-1;
-        int min=nums[nums.length-1];
+        int min=Integer.MAX_VALUE;
+        int p2=0;
         for(int i=nums.length-1;i>=0;i--){
-            min=Math.min(min,nums[i]);
-            if(nums[i]>min){
-                wrongp2=i;
-            }
+            if(nums[i]<=min){
+                min=nums[i];
+            }else{
+                p2=i;
 
+            }
         }
-        if(wrongp1==-1 || wrongp2==-1){
+        if(p1==0 && p2==0 ){
             return 0;
         }
-
-        return (wrongp1-wrongp2)+1;
+        return (p1-p2)+1;
         
     }
 }
