@@ -1,29 +1,33 @@
 class Solution {
     public int maxProduct(int[] nums) {
-
-        int leftp=1;
         int leftMax=Integer.MIN_VALUE;
+        int prod=1;
         for(int i=0;i<nums.length;i++){
-            leftp=leftp*nums[i];
-            leftMax=Math.max(leftp,leftMax);
-            if(leftp==0){
-                leftp=1;
+            prod=prod*nums[i];
+            leftMax=Math.max(leftMax,prod);
+            if(prod==0){
+                prod=1;
             }
 
         }
-        
-        
-        int rightp=1;
         int rightMax=Integer.MIN_VALUE;
+        int prod2=1;
         for(int i=nums.length-1;i>=0;i--){
-            rightp=rightp*nums[i];
-            rightMax=Math.max(rightp,rightMax);
-            if(rightp==0){
-                rightp=1;
+            prod2=prod2*nums[i];
+            rightMax=Math.max(rightMax,prod2);
+            if(prod2==0){
+                prod2=1;
             }
 
         }
-        return Math.max(leftMax,rightMax);
+        if(leftMax==Integer.MAX_VALUE && rightMax==Integer.MAX_VALUE){
+            return 0;
+        }
+        if(leftMax>=rightMax){
+            return leftMax;
+        }else{
+            return rightMax;
+        }
         
     }
 }
