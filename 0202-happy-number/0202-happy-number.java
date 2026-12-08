@@ -3,31 +3,27 @@ class Solution {
         int slow=n;
         int fast=n;
         do{
-            slow=square(slow);
-            fast=square(square(fast));
-            if(slow==1 || fast==1){
-                return true;
+            slow=seprate(slow);
+            fast=seprate(seprate(fast));
+            if(slow==fast && slow!=1){
+                return false;
             }
-            
-
         }while(slow!=fast);
-        return false;
+        return true;
+        
         
 
-
-
-
-
-
-        
+          
     }
-    public int square(int n){
+    public int seprate(int n){
         int sum=0;
         while(n>0){
-            int rem=n%10;
-            sum=sum+rem*rem;
-            n=n/10; 
+            int x=n%10;
+            sum=sum+x*x;
+            n=n/10;
+
         }
         return sum;
     }
+
 }
