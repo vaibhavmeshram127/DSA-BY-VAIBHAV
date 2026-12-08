@@ -10,23 +10,13 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        if(head==null){
-            return null;
+        ListNode fast=head;
+        ListNode slow=head;
+        while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
         }
-        ListNode count=head;
-        int len=0;
-        while(count!=null){
-            count=count.next;
-            len++;
-        }
-        int mid=len/2;
-        ListNode ans=head;
-        for(int i=0;i<mid;i++){
-            ans=ans.next;
-
-        }
-        return ans;
-
+        return slow;
         
     }
 }
