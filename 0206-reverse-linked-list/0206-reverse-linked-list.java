@@ -13,23 +13,19 @@ class Solution {
         if(head==null){
             return null;
         }
-
-        
-        
-        ListNode curr=head;
-        ListNode nex=curr.next;
         ListNode prev=null;
-        while(curr!=null){
-            curr.next=prev;
-            prev=curr;
-            curr=nex;
-            if(nex!=null){
-                nex=nex.next;
-
+        ListNode current=head;
+        ListNode next=current.next;
+        while(current!=null){
+            current.next=prev;
+            prev=current;
+            current=next;
+            if(next!=null){
+                next=next.next;
             }
-           
         }
-        return prev;
 
+        return prev;
+        
     }
 }
