@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1189-maximum-number-of-balloons) |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1422-maximum-score-after-splitting-a-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0724-find-pivot-index) |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1480-running-sum-of-1d-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1480-running-sum-of-1d-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1991-find-the-middle-index-in-array) |
 ## Monotonic Stack
