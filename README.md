@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0986-interval-list-intersections) |
 | [1480-running-sum-of-1d-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1480-running-sum-of-1d-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1991-find-the-middle-index-in-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1991-find-the-middle-index-in-array) |
 ## Math
 |  |
 | ------- |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1480-running-sum-of-1d-array) |
+| [1991-find-the-middle-index-in-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1991-find-the-middle-index-in-array) |
 ## Monotonic Stack
 |  |
 | ------- |
