@@ -1,32 +1,24 @@
 class Solution {
     public String removeDuplicates(String s) {
         Stack<Character> st=new Stack<>();
-        for(int i=0;i<s.length();i++){
+        for(int i=s.length()-1;i>=0;i--){
             char ch=s.charAt(i);
             if(!st.isEmpty()){
+                
                 if(st.peek()==ch){
                     st.pop();
-                }
-                else{
-                    st.push(ch);
+                    continue;
                 }
 
             }
-            else{
-                st.push(ch);
-            }
+            st.push(ch);
         }
-        String newS="";
+        String str="";
         while(!st.isEmpty()){
-            newS=newS+st.pop();
-            
-        }
+            str=str+st.pop();
 
-        String reverse="";
-        for(int i=newS.length()-1;i>=0;i--){
-            reverse=reverse+newS.charAt(i);
         }
-        return reverse;
+        return str;
         
     }
 }
