@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1991-find-the-middle-index-in-array) |
 ## Math
 |  |
