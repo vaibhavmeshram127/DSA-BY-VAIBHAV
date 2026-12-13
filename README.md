@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0986-interval-list-intersections) |
 | [1480-running-sum-of-1d-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1480-running-sum-of-1d-array) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1991-find-the-middle-index-in-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1991-find-the-middle-index-in-array) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0202-happy-number) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Stack
 |  |
 | ------- |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0392-is-subsequence) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0918-maximum-sum-circular-subarray) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Greedy
 |  |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0724-find-pivot-index) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1480-running-sum-of-1d-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1480-running-sum-of-1d-array) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1991-find-the-middle-index-in-array) |
 ## Monotonic Stack
