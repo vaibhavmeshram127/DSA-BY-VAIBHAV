@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0977-squares-of-a-sorted-array) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0739-daily-temperatures](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Binary Search
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0739-daily-temperatures](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0739-daily-temperatures) |
 ## String Matching
 |  |
 | ------- |
