@@ -1,19 +1,23 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        HashMap<Integer,Integer> map=new HashMap<>();
-        for(int i=0;i<nums.length;i++){
-            if(map.containsKey(nums[i])){
-                map.put(nums[i],map.get(nums[i])+1);
+        Arrays.sort(nums);
+        int digit=nums[0];
+        int count=1;
+        for(int i=1;i<nums.length;i++){
+            if(nums[i]==digit){
+                count++;
             }else{
-                map.put(nums[i],1);
+                if(count>nums.length/2){
+                    return digit;
+                }else{
+                    digit=nums[i];
+                    count=1;
+                }
             }
+
         }
-        for(int i=0;i<nums.length;i++){
-            if(map.get(nums[i])>nums.length/2){
-                return nums[i];
-            }
-        }
-        return -1;
+
+        return digit;
         
     }
 }
