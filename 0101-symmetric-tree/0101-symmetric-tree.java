@@ -15,10 +15,11 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-        if(root==null){
-            return true;
-        }
-        return helper(root.left,root.right);
+        TreeNode p=root;
+        TreeNode q=root;
+        return helper(p,q);
+        
+        
         
     }
     public boolean helper(TreeNode p,TreeNode q){
@@ -28,10 +29,10 @@ class Solution {
         if(p==null || q==null || p.val!=q.val){
             return false;
         }
+        boolean l=helper(p.left,q.right);
+        boolean r=helper(p.right,q.left);
+        return l && r;
 
-        boolean left=helper( p.left,q.right);
-        boolean right=helper( p.right,q.left);
-        return left && right;
-
+        
     }
 }
