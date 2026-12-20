@@ -4,11 +4,11 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             if(nums[i]==val){
                 continue;
-            }else{
+            }
+            else{
                 nums[idx]=nums[i];
                 idx++;
             }
-
         }
         return idx;
 
