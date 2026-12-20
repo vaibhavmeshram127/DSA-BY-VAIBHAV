@@ -6,8 +6,6 @@ class Solution {
                 return false;
             }
             max=Math.max(max,nums[i]+i);
-           
-        
         }
         return true;
         
