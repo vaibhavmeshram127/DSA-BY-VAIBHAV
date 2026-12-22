@@ -13,6 +13,7 @@
  *     }
  * }
  */
+
 class Solution {
     int idx=0;
     public TreeNode buildTree(int[] inorder, int[] postorder) {
@@ -21,22 +22,23 @@ class Solution {
             map.put(inorder[i],i);
         }
         idx=postorder.length-1;
-        return helper(inorder,0,inorder.length-1,postorder,map);
-
+        return helper(inorder,postorder,0,postorder.length-1,map);
+        
         
     }
-    public TreeNode helper(int [] inorder,int iStart,int iEnd, int[] postorder,HashMap<Integer,Integer> map){
-        
-        if(iStart>iEnd){
+    public TreeNode helper(int[] inorder,int[] postorder,int Pleft,int Pright,HashMap<Integer,Integer> map){
+        if(Pleft>Pright){
             return null;
         }
-        TreeNode root=new TreeNode(postorder[idx]);
         int i=map.get(postorder[idx]);
+        TreeNode root=new TreeNode(postorder[idx]);
         idx--;
-        root.right=helper(inorder,i+1,iEnd,postorder,map);
-        root.left=helper(inorder,iStart,i-1,postorder,map);
-        
+       
+        root.right=helper(inorder,postorder,i+1,Pright,map);
+        root.left=helper(inorder,postorder,Pleft,i-1,map);
         return root;
+
+
 
     }
 }
