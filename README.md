@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0986-interval-list-intersections) |
+| [1768-merge-strings-alternately](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [1768-merge-strings-alternately](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
 |  |
 | ------- |
