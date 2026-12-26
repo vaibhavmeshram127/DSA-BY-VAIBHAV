@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0560-subarray-sum-equals-k) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0605-can-place-flowers](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0724-find-pivot-index) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0135-candy) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0605-can-place-flowers](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0605-can-place-flowers) |
 ## Prefix Sum
 |  |
 | ------- |
