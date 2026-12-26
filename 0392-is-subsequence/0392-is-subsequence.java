@@ -1,20 +1,22 @@
 class Solution {
     public boolean isSubsequence(String s, String t) {
-        int i=0;
-        int j=0;
-        while(i<s.length() && j<t.length()){
+        int i=s.length()-1;
+        int j=t.length()-1;
+        while(i>=0 && j>=0){
             if(s.charAt(i)==t.charAt(j)){
-                i++;
+                i--;
+                j--;
+            }else{
+                j--;
             }
-            j++;
         }
-        if(i==s.length()){
+        if(i<0){
             return true;
         }else{
             return false;
         }
-
         
+
         
     }
 }
