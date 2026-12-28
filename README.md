@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0238-product-of-array-except-self) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0547-number-of-provinces) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0112-path-sum) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0547-number-of-provinces) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -444,9 +447,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0547-number-of-provinces) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vaibhavmeshram127/DSA-BY-VAIBHAV/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
